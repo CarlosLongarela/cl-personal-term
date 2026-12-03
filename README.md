@@ -17,8 +17,8 @@ Terminal setup script for Debian/Ubuntu systems. Installs and configures a moder
 ## Aliases configured
 
 ```bash
-alias ls="eza --icons"
-alias ll="eza -lah --icons"
+alias ls="eza --icons=auto"
+alias ll="eza -lah --icons=auto"
 alias tree="eza --tree"
 alias bat="batcat"   # auto-detected: batcat on Debian/Ubuntu, bat elsewhere
 alias h="show-help"  # quick reference cheatsheet
@@ -221,8 +221,8 @@ The installer manages your `~/.bashrc` intelligently:
 
 ```bash
 export PATH="$HOME/.local/bin:$PATH"
-alias ls="eza --icons"
-alias ll="eza -lah --icons"
+alias ls="eza --icons=auto"
+alias ll="eza -lah --icons=auto"
 alias tree="eza --tree"
 alias bat="batcat"  # or "bat" depending on system
 alias h="show-help"

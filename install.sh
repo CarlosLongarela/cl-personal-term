@@ -487,8 +487,8 @@ EOF
     {
         echo "# ── Aliases ───────────────────────────────────"
     } >> "$BASHRC"
-    append_line_if_missing 'alias ls="eza --icons"' "ls alias"
-    append_line_if_missing 'alias ll="eza -lah --icons"' "ll alias"
+    append_line_if_missing 'alias ls="eza --icons=auto"' "ls alias"
+    append_line_if_missing 'alias ll="eza -lah --icons=auto"' "ll alias"
     append_line_if_missing 'alias tree="eza --tree"' "tree alias"
     append_line_if_missing "alias bat=\"$BAT_CMD\"" "bat alias"
     append_line_if_missing 'alias h="show-help"' "h alias"

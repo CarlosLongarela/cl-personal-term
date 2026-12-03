@@ -64,8 +64,8 @@ row "** + Tab"         "Completar rutas/comandos"
 
 # ── Aliases ──────────────────────────────────────
 section " aliases"
-row "ls"               "eza --icons"
-row "ll"               "eza -lah --icons (detalle)"
+row "ls"               "eza --icons=auto"
+row "ll"               "eza -lah --icons=auto (detalle)"
 row "tree"             "eza --tree"
 row "bat <file>"       "cat con syntax highlighting"
 
